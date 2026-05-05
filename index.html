@@ -202,10 +202,10 @@ body::after{content:'';position:fixed;inset:0;background-image:linear-gradient(r
 //  GOOGLE SHEETS ANALYTICS
 //  Replace SHEET_URL with your deployed Google Apps Script Web App URL
 // ═══════════════════════════
-const SHEET_URL = 'YOUR_GOOGLE_APPS_SCRIPT_URL_HERE';
+const SHEET_URL = 'https://script.google.com/u/0/home/projects/1U49cRUzI-1x6QLK55Vkq3ysnuQVGUc4VFlQnBEeRNVFgu0nodUE1vePD/edit';
 
 function logToSheet(data) {
-  if (SHEET_URL === 'YOUR_GOOGLE_APPS_SCRIPT_URL_HERE') return; // skip if not configured
+  if (SHEET_URL === 'https://script.google.com/u/0/home/projects/1U49cRUzI-1x6QLK55Vkq3ysnuQVGUc4VFlQnBEeRNVFgu0nodUE1vePD/edit') return; // skip if not configured
   try {
     fetch(SHEET_URL, {
       method: 'POST',
