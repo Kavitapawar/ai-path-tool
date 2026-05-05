@@ -561,7 +561,7 @@ body::before{
 const SHEET_URL = 'https://script.google.com/macros/s/AKfycbw8FLd8WDTslLnaqBI1NvPNyJF9tYYDCC9Lv-xs571cq7lmO74nGFP0u2LvvsmcZ3HM/exec';
 
 function logToSheet(data) {
-  if (SHEET_URL === 'https://script.google.com/macros/s/AKfycbw8FLd8WDTslLnaqBI1NvPNyJF9tYYDCC9Lv-xs571cq7lmO74nGFP0u2LvvsmcZ3HM/exec') return; // skip if not configured
+  if (SHEET_URL === 'YOUR_GOOGLE_APPS_SCRIPT_URL') return; // skip if not configured
   try {
     fetch(SHEET_URL, {
       method: 'POST',
