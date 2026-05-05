@@ -558,10 +558,10 @@ body::before{
 //  GOOGLE SHEETS ANALYTICS
 //  Replace SHEET_URL with your deployed Google Apps Script Web App URL
 // ═══════════════════════════
-const SHEET_URL = 'https://script.google.com/u/0/home/projects/1U49cRUzI-1x6QLK55Vkq3ysnuQVGUc4VFlQnBEeRNVFgu0nodUE1vePD/edit';
+const SHEET_URL = 'https://script.google.com/macros/s/AKfycbw8FLd8WDTslLnaqBI1NvPNyJF9tYYDCC9Lv-xs571cq7lmO74nGFP0u2LvvsmcZ3HM/exec';
 
 function logToSheet(data) {
-  if (SHEET_URL === 'https://script.google.com/u/0/home/projects/1U49cRUzI-1x6QLK55Vkq3ysnuQVGUc4VFlQnBEeRNVFgu0nodUE1vePD/edit') return; // skip if not configured
+  if (SHEET_URL === 'https://script.google.com/macros/s/AKfycbw8FLd8WDTslLnaqBI1NvPNyJF9tYYDCC9Lv-xs571cq7lmO74nGFP0u2LvvsmcZ3HM/exec') return; // skip if not configured
   try {
     fetch(SHEET_URL, {
       method: 'POST',
